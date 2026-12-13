@@ -1,0 +1,119 @@
+[
+  {
+    "id": 41,
+    "title": "Sunny Backyard Picnic",
+    "enabled": true,
+    "themeColor": "#4CAF50",
+    "isPremium": false,
+    "imageUrlA": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_41_a.webp",
+    "imageUrlB": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_41_b.webp",
+    "differences": [
+      {
+        "id": 1,
+        "xPercent": 0.09,
+        "yPercent": 0.20,
+        "radiusPercent": 0.13,
+        "description": "Missing top red apple on tree"
+      },
+      {
+        "id": 2,
+        "xPercent": 0.36,
+        "yPercent": 0.16,
+        "radiusPercent": 0.13,
+        "description": "Kite changed from red to green"
+      },
+      {
+        "id": 3,
+        "xPercent": 0.56,
+        "yPercent": 0.75,
+        "radiusPercent": 0.13,
+        "description": "Teapot changed from blue to purple"
+      },
+      {
+        "id": 4,
+        "xPercent": 0.87,
+        "yPercent": 0.43,
+        "radiusPercent": 0.13,
+        "description": "Missing pink butterfly"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Happy Little Train",
+    "enabled": true,
+    "themeColor": "#0288D1",
+    "isPremium": false,
+    "imageUrlA": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_42_a.webp",
+    "imageUrlB": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_42_b.webp",
+    "differences": [
+      {
+        "id": 1,
+        "xPercent": 0.14,
+        "yPercent": 0.43,
+        "radiusPercent": 0.13,
+        "description": "Missing smaller pine tree"
+      },
+      {
+        "id": 2,
+        "xPercent": 0.39,
+        "yPercent": 0.91,
+        "radiusPercent": 0.13,
+        "description": "Missing smaller rubber duck"
+      },
+      {
+        "id": 3,
+        "xPercent": 0.57,
+        "yPercent": 0.50,
+        "radiusPercent": 0.13,
+        "description": "Train cab roof changed from red to yellow"
+      },
+      {
+        "id": 4,
+        "xPercent": 0.74,
+        "yPercent": 0.42,
+        "radiusPercent": 0.13,
+        "description": "Missing two flying birds under rainbow"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Cozy Playroom",
+    "enabled": true,
+    "themeColor": "#FB8C00",
+    "isPremium": false,
+    "imageUrlA": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_43_a.webp",
+    "imageUrlB": "https://raw.githubusercontent.com/solutionsquantacore-droid/LittleSteps_Dynamic_Data/main/find_diff/diff_43_b.webp",
+    "differences": [
+      {
+        "id": 1,
+        "xPercent": 0.32,
+        "yPercent": 0.40,
+        "radiusPercent": 0.13,
+        "description": "Missing red bird on windowsill"
+      },
+      {
+        "id": 2,
+        "xPercent": 0.24,
+        "yPercent": 0.66,
+        "radiusPercent": 0.15,
+        "description": "Bed blanket changed from teal to purple"
+      },
+      {
+        "id": 3,
+        "xPercent": 0.68,
+        "yPercent": 0.76,
+        "radiusPercent": 0.13,
+        "description": "Missing green stacking block on rug"
+      },
+      {
+        "id": 4,
+        "xPercent": 0.85,
+        "yPercent": 0.41,
+        "radiusPercent": 0.13,
+        "description": "Missing potted cactus on bookshelf"
+      }
+    ]
+  }
+]
